@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Post-it Digital</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <script src="program.js"></script>
+    <div class="container">
+        <h1>📝 Meu Organizador de Tarefas</h1>
+        
+        <!-- Formulário para criar um novo card -->
+        <div class="card-creator">
+            <textarea id="card-text" placeholder="Digite sua tarefa..."></textarea>
+            <div class="color-options">
+                <button class="color-btn" data-color="pink" title="Urgente"></button>
+                <button class="color-btn" data-color="yellow" title="Importante"></button>
+                <button class="color-btn" data-color="green" title="Pode esperar"></button>
+                <button class="color-btn" data-color="blue" title="Sem pressa"></button>
+            </div>
+            <button id="save-btn">Salvar</button>
+        </div>
+
+        <!-- Área onde os cards serão exibidos -->
+        <div class="cards-container" id="cards-container"></div>
+    </div>
+
+    <footer>
+        <p>Site idealizado por <strong>Ariane Novaes</strong> com a ajuda do <strong>DeepSeek Chat</strong>.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
